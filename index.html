@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#0f766e">
+<title>سوقنا — بيع واشتري في بني عبيد</title>
+<link rel="manifest" href="manifest.json">
+<link rel="apple-touch-icon" href="icon.svg">
+<link rel="icon" href="icon.svg">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="topbar">
+  <a class="logo" href="#/"><span class="mark">س</span><span>سوقنا</span></a>
+  <span class="spacer"></span>
+  <button class="iconbtn" data-act="search-focus" aria-label="بحث"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="7"/><path d="M20 20l-3.6-3.6"/></svg></button>
+  <button class="iconbtn" data-act="go-account" aria-label="حسابي"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="8" r="3.6"/><path d="M4.5 20c0-3.8 3.4-5.6 7.5-5.6s7.5 1.8 7.5 5.6"/></svg></button>
+</header>
+
+<main id="app" class="wrap"></main>
+
+<nav class="nav" id="nav">
+  <a href="#/" data-nav="home"><span class="ic"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 11l8-6.5 8 6.5v8.2a1 1 0 0 1-1 1h-4.5v-5.4h-5V20H5a1 1 0 0 1-1-1z"/></svg></span><span>الرئيسية</span></a>
+  <a href="#/fav" data-nav="fav"><span class="ic"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 20.5S4.5 16 4.5 10.6A3.9 3.9 0 0 1 12 8.3a3.9 3.9 0 0 1 7.5 2.3C19.5 16 12 20.5 12 20.5z"/></svg></span><span>المفضلة</span></a>
+  <a href="#/new" data-nav="new" class="fab"><span class="ic"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 5v14M5 12h14"/></svg></span><span>انشر إعلان</span></a>
+  <a href="#/chats" data-nav="chats"><span class="ic"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M20 12c0 3.9-3.6 7-8 7-1 0-2-.2-2.9-.5L5 20l1.3-3.2C5.5 15.5 5 13.8 5 12c0-3.9 3.6-7 8-7s7 3.1 7 7z"/></svg></span><span>محادثاتي</span></a>
+  <a href="#/me" data-nav="me"><span class="ic"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M8 6h12M8 12h12M8 18h12M4 6h.01M4 12h.01M4 18h.01"/></svg></span><span>إعلاناتي</span></a>
+</nav>
+
+<div id="sheetRoot"></div>
+<div id="toast" class="toast"></div>
+
+<script src="app.js"></script>
+</body>
+</html>

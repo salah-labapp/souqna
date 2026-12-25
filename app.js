@@ -8,7 +8,7 @@ const COL={'موبايلات':'#e0f2fe','إلكترونيات':'#ede9fe','أثا
 /* ---------- helpers ---------- */
 const $=s=>document.querySelector(s);
 const esc=s=>String(s==null?'':s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
-const money=n=>Number(n||0).toLocaleString('ar-EG')+' ج.م';
+const money=n=>Number(n||0).toLocaleString('en-US')+' ج.م';
 const uid=p=>p+'_'+Math.random().toString(36).slice(2,9);
 const hash=s=>{let h=5381;for(let i=0;i<s.length;i++)h=((h<<5)+h+s.charCodeAt(i))>>>0;return 'h'+h.toString(16)};
 function timeAgo(ts){const d=Math.floor((Date.now()-ts)/1000);

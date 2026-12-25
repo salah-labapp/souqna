@@ -75,7 +75,7 @@ input,select,textarea{font-family:inherit;font-size:15px}
 .nav .fab span{font-size:10.5px}
 
 /* buttons / forms */
-.btn{background:var(--teal);color:#fff;border:0;border-radius:14px;padding:12px 16px;font-weight:800;font-size:15px;width:100%}
+.btn{white-space:nowrap;background:var(--teal);color:#fff;border:0;border-radius:14px;padding:12px 16px;font-weight:800;font-size:15px;width:100%}
 .btn.ghost{background:#fff;color:var(--teal-d);border:1px solid #cfe9e4}
 .btn.gray{background:#eef2f1;color:#334}
 .btn.danger{background:#fee2e2;color:#b91c1c}
